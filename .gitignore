@@ -1,0 +1,26 @@
+# Vitis HLS & Vivado build outputs
+hls/build_hls/
+hls/.rigel_lopper*
+vivado/build_vivado/
+vivado/.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.vcd
+*.xsa
+*.dcp
+*.rpt
+*.ltx
+.Xil/
+
+# Keep compiled bitstreams
+!bitstreams/*.bit
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
