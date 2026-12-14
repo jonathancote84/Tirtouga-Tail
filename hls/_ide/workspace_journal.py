@@ -9,3 +9,7 @@ comp = client.create_hls_component(name = "build_hls",part = "xc7a15tcpg236-1",c
 comp = client.get_component(name="build_hls")
 comp.run(operation="C_SIMULATION")
 
+comp.run(operation="C_SIMULATION")
+
+comp.run(operation="SYNTHESIS")
+
