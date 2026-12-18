@@ -1,0 +1,343 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xECC4794714E3D0EA",
+      "device": "xc7a15tcpg236-1",
+      "gen_directory": "../../../../project_1.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "tirtouga_utm_hls_0": "",
+      "util_vector_logic_0": "",
+      "uart_axis_bridge_0": ""
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "btn0": {
+        "direction": "I",
+        "left": "0",
+        "right": "0",
+        "parameters": {
+          "PortType": {
+            "value": "undef",
+            "value_src": "ip_prop"
+          },
+          "PortType.PROP_SRC": {
+            "value": "false",
+            "value_src": "ip_prop"
+          }
+        }
+      },
+      "led_out": {
+        "type": "data",
+        "direction": "O",
+        "left": "1",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "rgb_led_out": {
+        "type": "data",
+        "direction": "O",
+        "left": "2",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "uart_rx": {
+        "direction": "I"
+      },
+      "uart_tx": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "tirtouga_utm_hls_0": {
+        "vlnv": "xilinx.com:hls:tirtouga_utm_hls:1.0",
+        "ip_revision": "2114915662",
+        "xci_name": "design_1_tirtouga_utm_hls_0_0",
+        "xci_path": "ip\\design_1_tirtouga_utm_hls_0_0\\design_1_tirtouga_utm_hls_0_0.xci",
+        "inst_hier_path": "tirtouga_utm_hls_0",
+        "has_run_ip_tcl": "true"
+      },
+      "util_vector_logic_0": {
+        "vlnv": "xilinx.com:ip:util_vector_logic:2.0",
+        "ip_revision": "5",
+        "xci_name": "design_1_util_vector_logic_0_0",
+        "xci_path": "ip\\design_1_util_vector_logic_0_0\\design_1_util_vector_logic_0_0.xci",
+        "inst_hier_path": "util_vector_logic_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_OPERATION": {
+            "value": "not"
+          },
+          "C_SIZE": {
+            "value": "1"
+          }
+        }
+      },
+      "uart_axis_bridge_0": {
+        "vlnv": "xilinx.com:module_ref:uart_axis_bridge:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_uart_axis_bridge_0_0",
+        "xci_path": "ip\\design_1_uart_axis_bridge_0_0\\design_1_uart_axis_bridge_0_0.xci",
+        "inst_hier_path": "uart_axis_bridge_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "uart_axis_bridge",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "m_axis": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_0",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_axis_tdata",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "m_axis_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "m_axis_tready",
+                "direction": "I"
+              }
+            }
+          },
+          "s_axis": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_0",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_axis_tdata",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "s_axis_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_axis_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "m_axis:s_axis",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "uart_rx": {
+            "direction": "I"
+          },
+          "uart_tx": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "tirtouga_utm_hls_0_uart_tx_stream": {
+        "interface_ports": [
+          "tirtouga_utm_hls_0/uart_tx_stream",
+          "uart_axis_bridge_0/s_axis"
+        ]
+      },
+      "uart_axis_bridge_0_m_axis": {
+        "interface_ports": [
+          "uart_axis_bridge_0/m_axis",
+          "tirtouga_utm_hls_0/uart_rx_stream"
+        ]
+      }
+    },
+    "nets": {
+      "Op1_0_1": {
+        "ports": [
+          "btn0",
+          "util_vector_logic_0/Op1"
+        ]
+      },
+      "clk_0_1": {
+        "ports": [
+          "clk",
+          "uart_axis_bridge_0/clk",
+          "tirtouga_utm_hls_0/ap_clk"
+        ]
+      },
+      "tirtouga_utm_hls_0_led_out": {
+        "ports": [
+          "tirtouga_utm_hls_0/led_out",
+          "led_out"
+        ]
+      },
+      "tirtouga_utm_hls_0_rgb_led_out": {
+        "ports": [
+          "tirtouga_utm_hls_0/rgb_led_out",
+          "rgb_led_out"
+        ]
+      },
+      "uart_axis_bridge_0_uart_tx": {
+        "ports": [
+          "uart_axis_bridge_0/uart_tx",
+          "uart_tx"
+        ]
+      },
+      "uart_rx_0_1": {
+        "ports": [
+          "uart_rx",
+          "uart_axis_bridge_0/uart_rx"
+        ]
+      },
+      "util_vector_logic_0_Res": {
+        "ports": [
+          "util_vector_logic_0/Res",
+          "uart_axis_bridge_0/rst_n",
+          "tirtouga_utm_hls_0/ap_rst_n"
+        ]
+      }
+    }
+  }
+}

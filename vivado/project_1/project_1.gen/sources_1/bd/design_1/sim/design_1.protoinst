@@ -1,0 +1,47 @@
+{
+	"version": "1.0",
+	"modules": {
+		"design_1": {
+			"proto_instances": {
+				"/tirtouga_utm_hls_0/uart_rx_stream": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"TDATA": { "actual": "uart_rx_stream_TDATA[7:0]"},
+						"TREADY": { "actual": "uart_rx_stream_TREADY"},
+						"TVALID": { "actual": "uart_rx_stream_TVALID"}
+					}
+				},
+				"/tirtouga_utm_hls_0/uart_tx_stream": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"TDATA": { "actual": "uart_tx_stream_TDATA[7:0]"},
+						"TREADY": { "actual": "uart_tx_stream_TREADY"},
+						"TVALID": { "actual": "uart_tx_stream_TVALID"}
+					}
+				},
+				"/uart_axis_bridge_0/m_axis": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "m_axis_tdata[7:0]"},
+						"TREADY": { "actual": "m_axis_tready"},
+						"TVALID": { "actual": "m_axis_tvalid"}
+					}
+				},
+				"/uart_axis_bridge_0/s_axis": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "s_axis_tdata[7:0]"},
+						"TREADY": { "actual": "s_axis_tready"},
+						"TVALID": { "actual": "s_axis_tvalid"}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,30 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.737796",
+   "Default View_TopLeft":"-160,-400",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x -50 -y -300 -defaultsOSRD
+preplace port port-id_uart_rx -pg 1 -lvl 0 -x -50 -y -260 -defaultsOSRD
+preplace port port-id_uart_tx -pg 1 -lvl 2 -x 400 -y -280 -defaultsOSRD
+preplace portBus btn0 -pg 1 -lvl 0 -x -50 -y -160 -defaultsOSRD
+preplace portBus led_out -pg 1 -lvl 2 -x 400 -y -50 -defaultsOSRD
+preplace portBus rgb_led_out -pg 1 -lvl 2 -x 400 -y -20 -defaultsOSRD
+preplace inst tirtouga_utm_hls_0 -pg 1 -lvl 1 -x 180 -y -40 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 1 -x 180 -y -160 -defaultsOSRD
+preplace inst uart_axis_bridge_0 -pg 1 -lvl 1 -x 180 -y -290 -defaultsOSRD
+preplace netloc clk_0_1 1 0 1 -30 -300n
+preplace netloc Op1_0_1 1 0 1 N -160
+preplace netloc tirtouga_utm_hls_0_led_out 1 1 1 360 -50n
+preplace netloc tirtouga_utm_hls_0_rgb_led_out 1 1 1 N -20
+preplace netloc util_vector_logic_0_Res 1 0 2 -20 -400 380
+preplace netloc uart_rx_0_1 1 0 1 N -260
+preplace netloc uart_axis_bridge_0_uart_tx 1 1 1 N -280
+preplace netloc uart_axis_bridge_0_m_axis 1 0 2 -10 -390 370
+preplace netloc tirtouga_utm_hls_0_uart_tx_stream 1 0 2 0 -380 360
+levelinfo -pg 1 -50 180 400
+pagesize -pg 1 -db -bbox -sgen -190 -420 560 160
+"
+}
+
