@@ -57,10 +57,12 @@ if {$::dispatch::connected} {
 
 OPTRACE "design_1_tirtouga_utm_hls_0_0_synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
+set_param chipscope.maxJobs 1
+set_param xicom.use_bs_reader 1
 set_msg_config -id {HDL-1065} -limit 10000
 set_param project.vivado.isBlockSynthRun true
 OPTRACE "Creating in-memory project" START { }
-create_project -in_memory -part xc7a15tcpg236-1
+create_project -in_memory -part xc7a35tcpg236-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
@@ -100,7 +102,7 @@ if { $cacheID == "" } {
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
-synth_design -top design_1_tirtouga_utm_hls_0_0 -part xc7a15tcpg236-1 -incremental_mode off -mode out_of_context
+synth_design -top design_1_tirtouga_utm_hls_0_0 -part xc7a35tcpg236-1 -incremental_mode off -mode out_of_context
 OPTRACE "synth_design" END { }
 OPTRACE "Write IP Cache" START { }
 

@@ -2,7 +2,7 @@
   "design": {
     "design_info": {
       "boundary_crc": "0xECC4794714E3D0EA",
-      "device": "xc7a15tcpg236-1",
+      "device": "xc7a35tcpg236-1",
       "gen_directory": "../../../../project_1.gen/sources_1/bd/design_1",
       "name": "design_1",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
@@ -303,8 +303,8 @@
       "clk_0_1": {
         "ports": [
           "clk",
-          "uart_axis_bridge_0/clk",
-          "tirtouga_utm_hls_0/ap_clk"
+          "tirtouga_utm_hls_0/ap_clk",
+          "uart_axis_bridge_0/clk"
         ]
       },
       "tirtouga_utm_hls_0_led_out": {
@@ -334,8 +334,8 @@
       "util_vector_logic_0_Res": {
         "ports": [
           "util_vector_logic_0/Res",
-          "uart_axis_bridge_0/rst_n",
-          "tirtouga_utm_hls_0/ap_rst_n"
+          "tirtouga_utm_hls_0/ap_rst_n",
+          "uart_axis_bridge_0/rst_n"
         ]
       }
     }

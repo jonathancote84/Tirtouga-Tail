@@ -1,0 +1,7 @@
+{
+  "workspaceRoot": "C:\\Users\\jonat\\Documents\\tirtouga-tail",
+  "mapping": {
+    "hls\\tirtouga_tb.cpp": "hls\\build_hls",
+    "hls\\tirtouga_utm_hls.cpp": "hls\\build_hls"
+  }
+}
